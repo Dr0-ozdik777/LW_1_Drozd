@@ -1,0 +1,125 @@
+Last login: Wed Aug 27 02:23:12 on ttys004
+ivandrozd@Dr0ozdik ~ % 
+  [Восстановлен 2 сент. 2025 г., 6:20:51 PM]
+Last login: Mon Sep  1 21:48:22 on ttys000
+Restored session: понедельник,  1 сентября 2025 г. 21:48:25 (MSK)
+ivandrozd@Dr0ozdik ~ % multipass shell resilient-wren
+Welcome to Ubuntu 24.04.3 LTS (GNU/Linux 6.8.0-71-generic aarch64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Tue Sep  2 15:23:27 UTC 2025
+
+  System load:             0.25
+  Usage of /:              45.1% of 3.80GB
+  Memory usage:            17%
+  Swap usage:              0%
+  Processes:               97
+  Users logged in:         0
+  IPv4 address for enp0s1: 192.168.64.16
+  IPv6 address for enp0s1: fde1:eeb5:1db6:6a75:5054:ff:fe65:51b5
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+Failed to connect to https://changelogs.ubuntu.com/meta-release-lts. Check your Internet connection or proxy settings
+
+
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+ubuntu@resilient-wren:~$ git --version
+git version 2.43.0
+ubuntu@resilient-wren:~$ git config --global user.name "Dr0-ozdik777"
+ubuntu@resilient-wren:~$ git config --global user.email "i.drozd0509@gmail.com"
+ubuntu@resilient-wren:~$ git config --global --list
+user.name=Dr0-ozdik777
+user.email=i.drozd0509@gmail.com
+ubuntu@resilient-wren:~$ mkdir my-first-repo
+ubuntu@resilient-wren:~$ cd my-first-repo
+ubuntu@resilient-wren:~/my-first-repo$ git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/ubuntu/my-first-repo/.git/
+ubuntu@resilient-wren:~/my-first-repo$ echo "Drozd IU8-35 first LW" >> README.md
+ubuntu@resilient-wren:~/my-first-repo$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	README.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+ubuntu@resilient-wren:~/my-first-repo$ git add README.md
+ubuntu@resilient-wren:~/my-first-repo$ git commit -m "Добавил README файл с заголовком"
+[master (root-commit) 51c379e] Добавил README файл с заголовком
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+ubuntu@resilient-wren:~/my-first-repo$ git remote add origin https://github.com/Dr0-ozdik777/LW_1_Drozd.git
+ubuntu@resilient-wren:~/my-first-repo$ git branch -M main
+ubuntu@resilient-wren:~/my-first-repo$ git push -u origin main
+Username for 'https://github.com': Dr0-ozdik777
+Password for 'https://Dr0-ozdik777@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Dr0-ozdik777/LW_1_Drozd.git/'
+ubuntu@resilient-wren:~/my-first-repo$ git remote add origin https://github.com/Dr0-ozdik777/LW_1_Drozd.git
+error: remote origin already exists.
+ubuntu@resilient-wren:~/my-first-repo$ git branch -M main
+ubuntu@resilient-wren:~/my-first-repo$ git push -u origin main
+Username for 'https://github.com': Dr0-ozdik777
+Password for 'https://Dr0-ozdik777@github.com': 
+remote: Repository not found.
+fatal: repository 'https://github.com/Dr0-ozdik777/LW_1_Drozd.git/' not found
+ubuntu@resilient-wren:~/my-first-repo$ git remote add origin https://github.com/Dr0-ozdik777/LW_1_Drozd.git
+error: remote origin already exists.
+ubuntu@resilient-wren:~/my-first-repo$  git branch -M main
+ubuntu@resilient-wren:~/my-first-repo$ git push -u origin main
+Username for 'https://github.com':Dr0-ozdik777
+Password for 'https://%D0%92%D0%BADr0-ozdik777@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Dr0-ozdik777/LW_1_Drozd.git/'
+ubuntu@resilient-wren:~/my-first-repo$ 
+ubuntu@resilient-wren:~/my-first-repo$ git branch -M main
+ubuntu@resilient-wren:~/my-first-repo$ git push -u origin main
+Username for 'https://github.com': Dr0-ozdik777
+Password for 'https://Dr0-ozdik777@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Dr0-ozdik777/LW_1_Drozd.git/'
+ubuntu@resilient-wren:~/my-first-repo$ git branch -M main
+ubuntu@resilient-wren:~/my-first-repo$ git push -u origin main
+Username for 'https://github.com': Dr0-ozdik777
+Password for 'https://Dr0-ozdik777@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Dr0-ozdik777/LW_1_Drozd.git/'
+ubuntu@resilient-wren:~/my-first-repo$ git remote set-url origin https://github.com/Dr0-ozdik777/LW_1_Drozd.git
+ubuntu@resilient-wren:~/my-first-repo$ git push -u origin main
+Username for 'https://github.com': Dr0-ozdik777
+Password for 'https://Dr0-ozdik777@github.com': 
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 284 bytes | 284.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/Dr0-ozdik777/LW_1_Drozd.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+ubuntu@resilient-wren:~/my-first-repo$ 
